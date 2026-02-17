@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="tip.css">
+</head>
+<body>
+
+  <div class="tip-container">
+    <h1>💰 Tip Calculator</h1>
+
+    <input type="number" id="bill" placeholder="Bill Amount ₹">
+    <input type="number" id="tip" placeholder="Tip Percentage %">
+    <input type="number" id="people" placeholder="Number of People">
+
+    <button onclick="calculateTip()">Calculate</button>
+
+    <div class="result">
+      <p>Tip per person: <span id="tipPerPerson">₹0</span></p>
+      <p>Total per person: <span id="totalPerPerson">₹0</span></p>
+    </div>
+  </div>
+
+  <script src="tip.js"></script>
+</body>
+</html>
